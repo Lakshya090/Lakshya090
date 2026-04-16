@@ -2,8 +2,6 @@
 <h1 align="center">Hi 👋, I'm Lakshya Sharma</h1>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=Lakshya090&label=Profile%20views&color=0e75b6&style=flat" alt="Lakshya090" /> </p>
 
-![MasterHead](assets/image.png)
-
 
 <h3 align="center">Aspiring software developer with a strong foundation in computer science and hands-on experience in web development using
 JavaScript, React, and Python. Successfully built scalable web applications and implemented real-time face recognition
