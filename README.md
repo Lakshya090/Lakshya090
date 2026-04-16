@@ -2,7 +2,7 @@
 <h1 align="center">Hi 👋, I'm Lakshya Sharma</h1>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=Lakshya090&label=Profile%20views&color=0e75b6&style=flat" alt="Lakshya090" /> </p>
 
-![MasterHead](https://www.freepik.com/free-vector/man-sysadmine-computer-programmer-working-computer_21852411.htm#fromView=keyword&page=1&position=7&uuid=552d3b8b-2e17-4eb1-a7cd-07e5a2035e15&query=Web+developer+cartoon)
+![MasterHead]("https://www.freepik.com/free-vector/man-sysadmine-computer-programmer-working-computer_21852411.htm#fromView=keyword&page=1&position=7&uuid=552d3b8b-2e17-4eb1-a7cd-07e5a2035e15&query=Web+developer+cartoon")
 
 
 <h3 align="center">Aspiring software developer with a strong foundation in computer science and hands-on experience in web development using
