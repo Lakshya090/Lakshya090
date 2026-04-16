@@ -28,7 +28,7 @@ a collaborative environment.</h3>
 
 
 
-<a target="_blank" href="https://www.linkedin.com/in/lakshya-sharma-211398257/" target="_blank"><img align="center" src="https://user-images.githubusercontent.com/112823546/212489016-dec18ce2-65ab-4a24-a9e0-3ecfbf02fe2f.png" alt="riya-sharma1099" height="30" width="40" /></a>
+<a target="_blank" href="https://www.linkedin.com/in/lakshya-sharma-211398257/" target="_blank"><img align="center" src="https://user-images.githubusercontent.com/112823546/212489016-dec18ce2-65ab-4a24-a9e0-3ecfbf02fe2f.png" alt="lakshya-sharma" height="30" width="40" /></a>
 </p>
 <hr>
 <h3 align="left">Familiar Tech Stack:</h3>
@@ -59,10 +59,10 @@ a collaborative environment.</h3>
 
 
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=a-1099&lans-count=4" alt="a-1099" /></p>
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lakshya090&lans-count=4" alt="Lakshya090" /></p>
 
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=a-1099&" alt="Lakshya090" /></p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Lakshya090&" alt="Lakshya090" /></p>
 </div>
 </br>
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=Lakshya090" alt="Lakshya090" /></a> </p>
